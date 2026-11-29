@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,338 · **Forks**: 590 · **Open issues**: 1,857 · **Contributors**: 173
+- **Stars**: 5,340 · **Forks**: 591 · **Open issues**: 1,857 · **Contributors**: 172
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 61 | 14 | 10 | 5 | 105 |
-| last60d | 2026-09-29 | 5 | 161 | 46 | 20 | 12 | 335 |
-| 90d | 2026-08-30 | 8 | 194 | 48 | 23 | 13 | 419 |
-| last180d | 2026-06-01 | 8 | 245 | 51 | 32 | 18 | 673 |
-| 360d | 2025-12-03 | 13 | 305 | 54 | 56 | 23 | 965 |
-| last720d | 2024-12-08 | 33 | 438 | 59 | 133 | 48 | 1523 |
+| 30d | 2026-10-30 | 2 | 61 | 13 | 10 | 5 | 86 |
+| last60d | 2026-09-30 | 4 | 159 | 45 | 20 | 12 | 198 |
+| 90d | 2026-08-31 | 8 | 194 | 48 | 23 | 13 | 409 |
+| last180d | 2026-06-02 | 8 | 245 | 51 | 32 | 18 | 605 |
+| 360d | 2025-12-04 | 13 | 305 | 54 | 55 | 23 | 959 |
+| last720d | 2024-12-09 | 33 | 434 | 59 | 132 | 47 | 1523 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for fonttools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:20:14Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:16:25Z._
