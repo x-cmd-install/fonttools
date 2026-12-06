@@ -1,26 +1,86 @@
-- repo: amazon_2
+- repo: openeuler_20_03_lts_sp3
   srcname: fonttools
   visiblename: fonttools
-  version: "2.4"
-  origversion: 2.4-3.amzn2
+  version: 3.29.0
+  origversion: 3.29.0-2.oe1
   status: outdated
-  summary: A tool to convert True/OpenType fonts to XML and back
+  summary: Tools to manipulate font files
   licenses:
-    - BSD
+    - MIT
   categories:
-    - Development/Tools
-- repo: aosc
-  srcname: desktop-fonts/fonttools
-  binname: fonttools
+    - Unspecified
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: python-fonttools
+  binname: python-fonttools
+  visiblename: python-fonttools
+  version: 4.69.1
+  origversion: 4.69.1-1
+  status: newest
+  summary: A library to manipulate font files from Python
+  licenses:
+    - MIT
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: fonttools
+  binnames:
+    - python3-fonttools
+    - python-fonttools-doc
+    - fonttools
   visiblename: fonttools
-  version: 4.53.1
-  origversion: 4.53.1-1
+  version: 4.38.0
+  origversion: 4.38.0-1+deb12u1
   status: outdated
-  summary: A library for manipulating fonts
   maintainers:
-    - fallback-mnt-aosc@repology
+    - debian-fonts@lists.debian.org
+    - lfaraone@debian.org
+    - mwei@debian.org
   categories:
     - fonts
+- repo: raspbian_stable
+  subrepo: main
+  srcname: fonttools
+  binnames:
+    - python3-fonttools
+    - fonttools
+    - python-fonttools-doc
+  visiblename: fonttools
+  version: 4.57.0
+  origversion: 4.57.0-1+deb13u1
+  status: outdated
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - lfaraone@debian.org
+    - mwei@debian.org
+  categories:
+    - fonts
+- repo: homebrew
+  srcname: fonttools
+  visiblename: fonttools
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Library for manipulating fonts
+- repo: aur
+  srcname: pypy3-fonttools
+  binname: pypy3-fonttools
+  visiblename: pypy3-fonttools
+  version: 4.69.1
+  origversion: 4.69.1-1
+  status: newest
+  summary: Tools to manipulate font files
+  maintainers:
+    - carlosal1015@aur
+  licenses:
+    - MIT
+- repo: gnuguix
+  srcname: python-fonttools
+  binname: python-fonttools
+  visiblename: python-fonttools
+  version: 4.59.2
+  origversion: null
+  status: outdated
+  summary: Tools to manipulate font files
 - repo: aixtoolbox
   srcname: python3.12-fonttools
   visiblename: python3.12-fonttools
@@ -43,32 +103,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: alpine_3_17
-  subrepo: community
-  srcname: py3-fonttools
-  binname: py3-fonttools-doc
-  visiblename: py3-fonttools-doc
-  version: 4.38.0
-  origversion: 4.38.0-r0
-  status: outdated
-  summary: Converts OpenType and TrueType fonts to and from XML (documentation)
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - MIT AND OFL-1.1
-- repo: alpine_3_17
-  subrepo: community
-  srcname: py3-fonttools
-  binname: py3-fonttools
-  visiblename: py3-fonttools
-  version: 4.38.0
-  origversion: 4.38.0-r0
-  status: outdated
-  summary: Converts OpenType and TrueType fonts to and from XML
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - MIT AND OFL-1.1
 - repo: alpine_3_18
   subrepo: community
   srcname: py3-fonttools
@@ -173,21 +207,6 @@
     - alpine@ptrcnull.me
   licenses:
     - MIT AND OFL-1.1
-- repo: apertis_v2023
-  subrepo: v2023/development
-  srcname: fonttools
-  binnames:
-    - python3-fonttools
-    - python-fonttools-doc
-    - fonttools
-  visiblename: fonttools
-  version: 4.19.1
-  origversion: 4.19.1-1apertis0
-  status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - lfaraone@debian.org
-    - mwei@debian.org
 - repo: alpine_3_20
   subrepo: community
   srcname: py3-fonttools
@@ -345,6 +364,45 @@
   licenses:
     - MIT AND OFL-1.1
 - repo: alpine_3_24
+  subrepo: community
+  srcname: py3-fonttools
+  binname: py3-fonttools-pyc
+  visiblename: py3-fonttools-pyc
+  version: 4.60.1
+  origversion: 4.60.1-r1
+  status: outdated
+  summary: Precompiled Python bytecode for py3-fonttools
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT AND OFL-1.1
+- repo: alpine_3_25
+  subrepo: community
+  srcname: py3-fonttools
+  binname: py3-fonttools
+  visiblename: py3-fonttools
+  version: 4.60.1
+  origversion: 4.60.1-r1
+  status: outdated
+  summary: Converts OpenType and TrueType fonts to and from XML
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT AND OFL-1.1
+- repo: alpine_3_25
+  subrepo: community
+  srcname: py3-fonttools
+  binname: py3-fonttools-doc
+  visiblename: py3-fonttools-doc
+  version: 4.60.1
+  origversion: 4.60.1-r1
+  status: outdated
+  summary: Converts OpenType and TrueType fonts to and from XML (documentation)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT AND OFL-1.1
+- repo: alpine_3_25
   subrepo: community
   srcname: py3-fonttools
   binname: py3-fonttools-pyc
@@ -418,8 +476,8 @@
     - fonttools
     - python3-module-fonttools
   visiblename: python3-module-fonttools
-  version: 4.66.1
-  origversion: 4.66.1-alt1
+  version: 4.68.0
+  origversion: 4.68.0-alt1
   status: outdated
   summary: Converts OpenType and TrueType fonts to and from XML
   maintainers:
@@ -439,6 +497,44 @@
     - BSD
   categories:
     - Development/Tools
+- repo: amazon_2
+  srcname: fonttools
+  visiblename: fonttools
+  version: "2.4"
+  origversion: 2.4-3.amzn2
+  status: outdated
+  summary: A tool to convert True/OpenType fonts to XML and back
+  licenses:
+    - BSD
+  categories:
+    - Development/Tools
+- repo: aosc
+  srcname: desktop-fonts/fonttools
+  binname: fonttools
+  visiblename: fonttools
+  version: 4.53.1
+  origversion: 4.53.1-1
+  status: outdated
+  summary: A library for manipulating fonts
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - fonts
+- repo: apertis_v2023
+  subrepo: v2023/development
+  srcname: fonttools
+  binnames:
+    - python3-fonttools
+    - python-fonttools-doc
+    - fonttools
+  visiblename: fonttools
+  version: 4.19.1
+  origversion: 4.19.1-1apertis0
+  status: outdated
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - lfaraone@debian.org
+    - mwei@debian.org
 - repo: apertis_v2024
   subrepo: v2024/development
   srcname: fonttools
@@ -504,22 +600,10 @@
   srcname: python-fonttools
   binname: python-fonttools
   visiblename: python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
+  version: 4.69.1
+  origversion: 4.69.1-1
   status: newest
   summary: A library to manipulate font files from Python
-  licenses:
-    - MIT
-- repo: aur
-  srcname: pypy3-fonttools
-  binname: pypy3-fonttools
-  visiblename: pypy3-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
-  status: newest
-  summary: Tools to manipulate font files
-  maintainers:
-    - carlosal1015@aur
   licenses:
     - MIT
 - repo: aur
@@ -539,8 +623,8 @@
   srcname: python-fonttools
   binname: python-fonttools
   visiblename: python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
+  version: 4.69.1
+  origversion: 4.69.1-1
   status: newest
   summary: A library to manipulate font files from Python
   licenses:
@@ -562,8 +646,8 @@
   srcname: python-fonttools
   binname: python-fonttools
   visiblename: python-fonttools
-  version: 4.61.1
-  origversion: 4.61.1-r1
+  version: 4.68.0
+  origversion: 4.68.0-r0
   status: outdated
   summary: Library to manipulate font files from Python
   licenses:
@@ -573,8 +657,8 @@
   srcname: python-fonttools
   binname: python-fonttools-doc
   visiblename: python-fonttools-doc
-  version: 4.61.1
-  origversion: 4.61.1-r1
+  version: 4.68.0
+  origversion: 4.68.0-r0
   status: outdated
   summary: Library to manipulate font files from Python (documentation)
   licenses:
@@ -584,36 +668,19 @@
   srcname: python-fonttools
   binname: python-fonttools-man
   visiblename: python-fonttools-man
-  version: 4.61.1
-  origversion: 4.61.1-r1
+  version: 4.68.0
+  origversion: 4.68.0-r0
   status: outdated
   summary: Library to manipulate font files from Python (manual pages)
   licenses:
     - MIT AND OFL-1.1 AND BSD-3-Clause AND Apache-2.0
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: fonttools
-  binnames:
-    - python3-fonttools
-    - fonttools
-    - python-fonttools-doc
-  visiblename: fonttools
-  version: 4.65.0
-  origversion: 4.65.0-2
-  status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - lfaraone@debian.org
-    - mwei@debian.org
-  categories:
-    - fonts
 - repo: chimera
   subrepo: main
   srcname: python-fonttools
   binname: python-fonttools-pycache
   visiblename: python-fonttools-pycache
-  version: 4.61.1
-  origversion: 4.61.1-r1
+  version: 4.68.0
+  origversion: 4.68.0-r0
   status: outdated
   summary: Library to manipulate font files from Python (Python bytecode)
   licenses:
@@ -624,7 +691,7 @@
   visiblename: python-fonttools-debuginfo
   version: 4.68.0
   origversion: 4.68.0-1
-  status: newest
+  status: outdated
   summary: Tools to manipulate font files
   maintainers:
     - marco.atzeri@cygwin
@@ -638,7 +705,7 @@
   visiblename: python3-fonttools
   version: 4.68.0
   origversion: 4.68.0-1
-  status: newest
+  status: outdated
   summary: Tools to manipulate font files
   maintainers:
     - marco.atzeri@cygwin
@@ -652,7 +719,7 @@
   visiblename: python312-fonttools
   version: 4.68.0
   origversion: 4.68.0-1
-  status: newest
+  status: outdated
   summary: Tools to manipulate font files
   maintainers:
     - marco.atzeri@cygwin
@@ -666,7 +733,7 @@
   visiblename: python37-fonttools
   version: 4.68.0
   origversion: 4.68.0-1
-  status: newest
+  status: outdated
   summary: Tools to manipulate font files
   maintainers:
     - marco.atzeri@cygwin
@@ -680,7 +747,7 @@
   visiblename: python38-fonttools
   version: 4.68.0
   origversion: 4.68.0-1
-  status: newest
+  status: outdated
   summary: Tools to manipulate font files
   maintainers:
     - marco.atzeri@cygwin
@@ -694,7 +761,7 @@
   visiblename: python39-fonttools
   version: 4.68.0
   origversion: 4.68.0-1
-  status: newest
+  status: outdated
   summary: Tools to manipulate font files
   maintainers:
     - marco.atzeri@cygwin
@@ -753,28 +820,6 @@
     - mwei@debian.org
   categories:
     - fonts
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: python-fonttools
-  binname: python-fonttools
-  visiblename: python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
-  status: newest
-  summary: A library to manipulate font files from Python
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: python-fonttools
-  binname: python-fonttools
-  visiblename: python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
-  status: newest
-  summary: A library to manipulate font files from Python
-  licenses:
-    - MIT
 - repo: debian_14
   subrepo: forky/main
   srcname: fonttools
@@ -783,15 +828,26 @@
     - fonttools
     - python-fonttools-doc
   visiblename: fonttools
-  version: 4.65.0
-  origversion: 4.65.0-2
-  status: outdated
+  version: 4.69.1+really4.65.0
+  origversion: 4.69.1+really4.65.0-1
+  status: incorrect
   maintainers:
     - debian-fonts@lists.debian.org
     - lfaraone@debian.org
     - mwei@debian.org
   categories:
     - fonts
+- repo: openeuler_20_03_lts_sp4
+  srcname: fonttools
+  visiblename: fonttools
+  version: 3.29.0
+  origversion: 3.29.0-2.oe2003sp4
+  status: outdated
+  summary: Tools to manipulate font files
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: debian_unstable
   subrepo: sid/main
   srcname: fonttools
@@ -800,9 +856,9 @@
     - fonttools
     - python-fonttools-doc
   visiblename: fonttools
-  version: 4.65.0
-  origversion: 4.65.0-2
-  status: outdated
+  version: 4.69.1+really4.65.0
+  origversion: 4.69.1+really4.65.0-1
+  status: incorrect
   maintainers:
     - debian-fonts@lists.debian.org
     - lfaraone@debian.org
@@ -860,6 +916,23 @@
     - mwei@debian.org
   categories:
     - fonts
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: fonttools
+  binnames:
+    - python3-fonttools
+    - fonttools
+    - python-fonttools-doc
+  visiblename: fonttools
+  version: 4.69.1+really4.65.0
+  origversion: 4.69.1+really4.65.0-1
+  status: incorrect
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - lfaraone@debian.org
+    - mwei@debian.org
+  categories:
+    - fonts
 - repo: epel_9
   srcname: fonttools
   binnames:
@@ -885,51 +958,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: python-fonttools
-  binname: python-fonttools
-  visiblename: python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
-  status: newest
-  summary: A library to manipulate font files from Python
-  licenses:
-    - MIT
-- repo: pardus_21
-  subrepo: main
-  srcname: fonttools
-  binnames:
-    - python3-fonttools
-    - python-fonttools-doc
-    - fonttools
-  visiblename: fonttools
-  version: 4.19.1
-  origversion: 4.19.1-1
-  status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - lfaraone@debian.org
-    - mwei@debian.org
-  categories:
-    - fonts
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: fonttools
-  binnames:
-    - python3-fonttools
-    - fonttools
-    - python-fonttools-doc
-  visiblename: fonttools
-  version: 4.57.0
-  origversion: 4.57.0-1+deb13u1
-  status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - lfaraone@debian.org
-    - mwei@debian.org
-  categories:
-    - fonts
 - repo: epel_10
   srcname: fonttools
   binnames:
@@ -966,58 +994,14 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-python
-- repo: fedora_39
-  subrepo: release
-  srcname: fonttools
-  binnames:
-    - fonttools
-    - python3-fonttools
-    - python3-fonttools+graphite
-    - python3-fonttools+interpolatable
-    - python3-fonttools+lxml
-    - python3-fonttools+plot
-    - python3-fonttools+symfont
-    - python3-fonttools+type1
-    - python3-fonttools+ufo
-    - python3-fonttools+unicode
-    - python3-fonttools+woff
-    - fonttools-debuginfo
-    - fonttools-debugsource
-  visiblename: fonttools
-  version: 4.42.0
-  origversion: 4.42.0-2.fc39
-  status: legacy
-  summary: Tools to manipulate font files
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: fonttools
-  binnames:
-    - fonttools
-    - python3-fonttools
-    - python3-fonttools+graphite
-    - python3-fonttools+interpolatable
-    - python3-fonttools+lxml
-    - python3-fonttools+plot
-    - python3-fonttools+symfont
-    - python3-fonttools+type1
-    - python3-fonttools+ufo
-    - python3-fonttools+unicode
-    - python3-fonttools+woff
-    - fonttools-debuginfo
-    - fonttools-debugsource
-  visiblename: fonttools
-  version: 4.43.1
-  origversion: 4.43.1-1.fc39
+- repo: haikuports_master
+  srcname: dev-python/fonttools
+  visiblename: dev-python/fonttools
+  version: 4.40.0
+  origversion: null
   status: outdated
-  summary: Tools to manipulate font files
-  licenses:
-    - MIT
   categories:
-    - Unspecified
+    - dev-python
 - repo: fedora_40
   subrepo: release
   srcname: fonttools
@@ -1095,23 +1079,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: parrot
-  subrepo: parrot/main
-  srcname: fonttools
-  binnames:
-    - python3-fonttools
-    - fonttools
-    - python-fonttools-doc
-  visiblename: fonttools
-  version: 4.57.0
-  origversion: 4.57.0-1+deb13u1
-  status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - lfaraone@debian.org
-    - mwei@debian.org
-  categories:
-    - fonts
 - repo: fedora_42
   subrepo: release
   srcname: fonttools
@@ -1133,33 +1100,6 @@
   visiblename: fonttools
   version: 4.56.0
   origversion: 4.56.0-2.fc42
-  status: legacy
-  summary: Tools to manipulate font files
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_43
-  subrepo: release
-  srcname: fonttools
-  binnames:
-    - fonttools
-    - python3-fonttools
-    - python3-fonttools+graphite
-    - python3-fonttools+interpolatable
-    - python3-fonttools+lxml
-    - python3-fonttools+plot
-    - python3-fonttools+repacker
-    - python3-fonttools+symfont
-    - python3-fonttools+type1
-    - python3-fonttools+ufo
-    - python3-fonttools+unicode
-    - python3-fonttools+woff
-    - fonttools-debuginfo
-    - fonttools-debugsource
-  visiblename: fonttools
-  version: 4.60.0
-  origversion: 4.60.0-2.fc43
   status: legacy
   summary: Tools to manipulate font files
   licenses:
@@ -1206,7 +1146,7 @@
     - BSD
   categories:
     - dev-python
-- repo: fedora_44
+- repo: fedora_43
   subrepo: release
   srcname: fonttools
   binnames:
@@ -1225,8 +1165,8 @@
     - fonttools-debuginfo
     - fonttools-debugsource
   visiblename: fonttools
-  version: 4.61.1
-  origversion: 4.61.1-2.fc44
+  version: 4.60.0
+  origversion: 4.60.0-2.fc43
   status: legacy
   summary: Tools to manipulate font files
   licenses:
@@ -1255,6 +1195,40 @@
   version: 4.62.1
   origversion: 4.62.1-1.fc44
   status: outdated
+  summary: Tools to manipulate font files
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: homebrew
+  srcname: fonttools
+  visiblename: fonttools
+  version: 4.69.1
+  origversion: null
+  status: newest
+  summary: Library for manipulating fonts
+- repo: fedora_44
+  subrepo: release
+  srcname: fonttools
+  binnames:
+    - fonttools
+    - python3-fonttools
+    - python3-fonttools+graphite
+    - python3-fonttools+interpolatable
+    - python3-fonttools+lxml
+    - python3-fonttools+plot
+    - python3-fonttools+repacker
+    - python3-fonttools+symfont
+    - python3-fonttools+type1
+    - python3-fonttools+ufo
+    - python3-fonttools+unicode
+    - python3-fonttools+woff
+    - fonttools-debuginfo
+    - fonttools-debugsource
+  visiblename: fonttools
+  version: 4.61.1
+  origversion: 4.61.1-2.fc44
+  status: legacy
   summary: Tools to manipulate font files
   licenses:
     - MIT
@@ -1308,25 +1282,12 @@
   visiblename: fonttools
   version: 4.68.0
   origversion: 4.68.0-1.fc45
-  status: newest
+  status: outdated
   summary: Tools to manipulate font files
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: kaos
-  subrepo: main
-  srcname: python3-fonttools
-  binname: python3-fonttools
-  visiblename: python3-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
-  status: newest
-  summary: Converts OpenType and TrueType fonts to and from XML
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - BSD
 - repo: fedora_rawhide
   subrepo: development
   srcname: fonttools
@@ -1346,8 +1307,8 @@
     - fonttools-debuginfo
     - fonttools-debugsource
   visiblename: fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1.fc46
+  version: 4.69.1
+  origversion: 4.69.1-1.fc46
   status: newest
   summary: Tools to manipulate font files
   licenses:
@@ -1360,7 +1321,7 @@
   visiblename: print/py-fonttools
   version: 4.68.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Open source library for manipulating fonts, written in Python
   maintainers:
     - sunpoet@freebsd.org
@@ -1369,9 +1330,9 @@
 - repo: gentoo
   srcname: dev-python/fonttools
   visiblename: dev-python/fonttools
-  version: 4.66.1
+  version: 4.69.1
   origversion: null
-  status: legacy
+  status: newest
   summary: Library for manipulating TrueType, OpenType, AFM and Type1 fonts
   maintainers:
     - python@gentoo.org
@@ -1397,19 +1358,6 @@
   visiblename: dev-python/fonttools
   version: 4.68.0
   origversion: null
-  status: newest
-  summary: Library for manipulating TrueType, OpenType, AFM and Type1 fonts
-  maintainers:
-    - python@gentoo.org
-  licenses:
-    - BSD
-  categories:
-    - dev-python
-- repo: gentoo
-  srcname: dev-python/fonttools
-  visiblename: dev-python/fonttools
-  version: 4.66.0
-  origversion: null
   status: legacy
   summary: Library for manipulating TrueType, OpenType, AFM and Type1 fonts
   maintainers:
@@ -1418,36 +1366,6 @@
     - BSD
   categories:
     - dev-python
-- repo: gnuguix
-  srcname: python-fonttools
-  binname: python-fonttools
-  visiblename: python-fonttools
-  version: 4.59.2
-  origversion: null
-  status: outdated
-  summary: Tools to manipulate font files
-- repo: haikuports_master
-  srcname: dev-python/fonttools
-  visiblename: dev-python/fonttools
-  version: 4.40.0
-  origversion: null
-  status: outdated
-  categories:
-    - dev-python
-- repo: homebrew
-  srcname: fonttools
-  visiblename: fonttools
-  version: 4.68.0
-  origversion: null
-  status: newest
-  summary: Library for manipulating fonts
-- repo: homebrew
-  srcname: fonttools
-  visiblename: fonttools
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Library for manipulating fonts
 - repo: kali_rolling
   subrepo: main
   srcname: fonttools
@@ -1457,7 +1375,7 @@
     - python-fonttools-doc
   visiblename: fonttools
   version: 4.65.0
-  origversion: 4.65.0-1
+  origversion: 4.65.0-2
   status: outdated
   maintainers:
     - debian-fonts@lists.debian.org
@@ -1465,6 +1383,19 @@
     - mwei@debian.org
   categories:
     - fonts
+- repo: kaos
+  subrepo: main
+  srcname: python3-fonttools
+  binname: python3-fonttools
+  visiblename: python3-fonttools
+  version: 4.69.1
+  origversion: 4.69.1-1
+  status: newest
+  summary: Converts OpenType and TrueType fonts to and from XML
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - BSD
 - repo: liguros_stable
   srcname: dev-python/fonttools
   visiblename: dev-python/fonttools
@@ -1478,6 +1409,18 @@
     - BSD
   categories:
     - dev-python
+- repo: openbsd
+  srcname: print/py-fonttools
+  binname: py3-fonttools
+  visiblename: print/py-fonttools
+  version: 4.62.1
+  origversion: null
+  status: outdated
+  summary: library to manipulate font files from for Python
+  maintainers:
+    - ports@openbsd.org
+  categories:
+    - print
 - repo: liguros_stable
   srcname: dev-python/fonttools
   visiblename: dev-python/fonttools
@@ -1520,9 +1463,9 @@
 - repo: liguros_develop
   srcname: dev-python/fonttools
   visiblename: dev-python/fonttools
-  version: 4.66.1
+  version: 4.69.1
   origversion: null
-  status: legacy
+  status: newest
   summary: Library for manipulating TrueType, OpenType, AFM and Type1 fonts
   maintainers:
     - python@gentoo.org
@@ -1535,7 +1478,7 @@
   visiblename: dev-python/fonttools
   version: 4.68.0
   origversion: null
-  status: newest
+  status: legacy
   summary: Library for manipulating TrueType, OpenType, AFM and Type1 fonts
   maintainers:
     - python@gentoo.org
@@ -1556,24 +1499,11 @@
     - BSD
   categories:
     - dev-python
-- repo: liguros_develop
-  srcname: dev-python/fonttools
-  visiblename: dev-python/fonttools
-  version: 4.66.0
-  origversion: null
-  status: legacy
-  summary: Library for manipulating TrueType, OpenType, AFM and Type1 fonts
-  maintainers:
-    - python@gentoo.org
-  licenses:
-    - BSD
-  categories:
-    - dev-python
 - repo: macports
   srcname: python/py-fonttools
   binname: py-fonttools
   visiblename: py-fonttools
-  version: 4.68.0
+  version: 4.69.1
   origversion: null
   status: newest
   summary: XML<->TrueType/OpenType Converter
@@ -1584,26 +1514,22 @@
     - MIT
   categories:
     - python
-- repo: macports
-  srcname: python/py-fonttools
-  binname: py313-fonttools
-  visiblename: py313-fonttools
-  version: 4.68.0
-  origversion: null
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: python-fonttools
+  binname: python-fonttools
+  visiblename: python-fonttools
+  version: 4.69.1
+  origversion: 4.69.1-1
   status: newest
-  summary: XML<->TrueType/OpenType Converter
-  maintainers:
-    - amake@macports
-    - amake@github
+  summary: A library to manipulate font files from Python
   licenses:
     - MIT
-  categories:
-    - python
 - repo: macports
   srcname: python/py-fonttools
   binname: py311-fonttools
   visiblename: py311-fonttools
-  version: 4.68.0
+  version: 4.69.1
   origversion: null
   status: newest
   summary: XML<->TrueType/OpenType Converter
@@ -1618,7 +1544,7 @@
   srcname: python/py-fonttools
   binname: py312-fonttools
   visiblename: py312-fonttools
-  version: 4.68.0
+  version: 4.69.1
   origversion: null
   status: newest
   summary: XML<->TrueType/OpenType Converter
@@ -1631,9 +1557,9 @@
     - python
 - repo: macports
   srcname: python/py-fonttools
-  binname: py315-fonttools
-  visiblename: py315-fonttools
-  version: 4.68.0
+  binname: py313-fonttools
+  visiblename: py313-fonttools
+  version: 4.69.1
   origversion: null
   status: newest
   summary: XML<->TrueType/OpenType Converter
@@ -1648,7 +1574,22 @@
   srcname: python/py-fonttools
   binname: py314-fonttools
   visiblename: py314-fonttools
-  version: 4.68.0
+  version: 4.69.1
+  origversion: null
+  status: newest
+  summary: XML<->TrueType/OpenType Converter
+  maintainers:
+    - amake@macports
+    - amake@github
+  licenses:
+    - MIT
+  categories:
+    - python
+- repo: macports
+  srcname: python/py-fonttools
+  binname: py315-fonttools
+  visiblename: py315-fonttools
+  version: 4.69.1
   origversion: null
   status: newest
   summary: XML<->TrueType/OpenType Converter
@@ -1719,7 +1660,7 @@
   visiblename: fonttools
   version: 4.68.0
   origversion: 4.68.0-1.mga11
-  status: newest
+  status: outdated
   summary: A tool to convert True/OpenType fonts to XML and back
   licenses:
     - BSD
@@ -1732,25 +1673,16 @@
   visiblename: python-fonttools
   version: 4.68.0
   origversion: 4.68.0-1
-  status: newest
+  status: outdated
   summary: A library to manipulate font files from Python
   licenses:
     - MIT
-- repo: pclinuxos
-  srcname: fonttools
-  visiblename: fonttools
-  version: 4.60.1
-  origversion: 4.60.1-1pclos2025
-  status: outdated
-  summary: A tool to convert True/OpenType fonts to XML and back
-  categories:
-    - Development/Other
 - repo: msys2_clang64
   srcname: mingw-w64-python-fonttools
   binname: mingw-w64-clang-x86_64-python-fonttools
   visiblename: mingw-w64-clang-x86_64-python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
+  version: 4.69.1
+  origversion: 4.69.1-1
   status: newest
   summary: Converts OpenType and TrueType fonts to and from XML (mingw-w64)
   licenses:
@@ -1759,8 +1691,8 @@
   srcname: mingw-w64-python-fonttools
   binname: mingw-w64-clang-aarch64-python-fonttools
   visiblename: mingw-w64-clang-aarch64-python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
+  version: 4.69.1
+  origversion: 4.69.1-1
   status: newest
   summary: Converts OpenType and TrueType fonts to and from XML (mingw-w64)
   licenses:
@@ -1770,8 +1702,8 @@
   srcname: mingw-w64-python-fonttools
   binname: mingw-w64-x86_64-python-fonttools
   visiblename: mingw-w64-x86_64-python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
+  version: 4.69.1
+  origversion: 4.69.1-1
   status: newest
   summary: Converts OpenType and TrueType fonts to and from XML (mingw-w64)
   licenses:
@@ -1780,8 +1712,8 @@
   srcname: mingw-w64-python-fonttools
   binname: mingw-w64-ucrt-x86_64-python-fonttools
   visiblename: mingw-w64-ucrt-x86_64-python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1
+  version: 4.69.1
+  origversion: 4.69.1-1
   status: newest
   summary: Converts OpenType and TrueType fonts to and from XML (mingw-w64)
   licenses:
@@ -1891,7 +1823,7 @@
   categories:
     - python312Packages
 - repo: nix_stable_26_05
-  srcname: python314Packages.fonttools
+  srcname: python313Packages.fonttools
   visiblename: fonttools
   version: 4.61.1
   origversion: null
@@ -1902,11 +1834,72 @@
   licenses:
     - MIT
   categories:
-    - python314Packages
+    - python313Packages
 - repo: nix_stable_26_05
-  srcname: python313Packages.fonttools
+  srcname: python314Packages.fonttools
   visiblename: fonttools
   version: 4.61.1
+  origversion: null
+  status: outdated
+  summary: Library to manipulate font files from Python
+  maintainers:
+    - sternenseemann@systemli.org
+  licenses:
+    - MIT
+  categories:
+    - python314Packages
+- repo: nix_stable_26_11
+  srcname: python313Packages.fonttools
+  visiblename: fonttools
+  version: 4.63.0
+  origversion: null
+  status: outdated
+  summary: Library to manipulate font files from Python
+  maintainers:
+    - sternenseemann@systemli.org
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
+  srcname: fonttools
+  visiblename: fonttools
+  version: 4.63.0
+  origversion: null
+  status: outdated
+  summary: Library to manipulate font files from Python
+  maintainers:
+    - sternenseemann@systemli.org
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: python314Packages.fonttools
+  visiblename: fonttools
+  version: 4.63.0
+  origversion: null
+  status: outdated
+  summary: Library to manipulate font files from Python
+  maintainers:
+    - sternenseemann@systemli.org
+  licenses:
+    - MIT
+  categories:
+    - python314Packages
+- repo: nix_unstable
+  srcname: fonttools
+  visiblename: fonttools
+  version: 4.63.0
+  origversion: null
+  status: outdated
+  summary: Library to manipulate font files from Python
+  maintainers:
+    - sternenseemann@systemli.org
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: python313Packages.fonttools
+  visiblename: fonttools
+  version: 4.63.0
   origversion: null
   status: outdated
   summary: Library to manipulate font files from Python
@@ -1929,79 +1922,6 @@
     - MIT
   categories:
     - python314Packages
-- repo: nix_unstable
-  srcname: python313Packages.fonttools
-  visiblename: fonttools
-  version: 4.63.0
-  origversion: null
-  status: outdated
-  summary: Library to manipulate font files from Python
-  maintainers:
-    - sternenseemann@systemli.org
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: nix_unstable
-  srcname: fonttools
-  visiblename: fonttools
-  version: 4.63.0
-  origversion: null
-  status: outdated
-  summary: Library to manipulate font files from Python
-  maintainers:
-    - sternenseemann@systemli.org
-  licenses:
-    - MIT
-- repo: openbsd
-  srcname: print/py-fonttools
-  binname: py3-fonttools
-  visiblename: print/py-fonttools
-  version: 4.62.1
-  origversion: null
-  status: outdated
-  summary: library to manipulate font files from for Python
-  maintainers:
-    - ports@openbsd.org
-  categories:
-    - print
-- repo: openeuler_20_03_lts_sp3
-  srcname: fonttools
-  visiblename: fonttools
-  version: 3.29.0
-  origversion: 3.29.0-2.oe1
-  status: outdated
-  summary: Tools to manipulate font files
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_20_03_lts_sp4
-  srcname: fonttools
-  visiblename: fonttools
-  version: 3.29.0
-  origversion: 3.29.0-2.oe2003sp4
-  status: outdated
-  summary: Tools to manipulate font files
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_22_03_lts_sp1
-  srcname: fonttools
-  binnames:
-    - fonttools
-    - python3-fonttools
-    - fonttools-help
-  visiblename: fonttools
-  version: 3.29.0
-  origversion: 3.29.0-5.oe2203sp1
-  status: outdated
-  summary: Tools to manipulate font files
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: openeuler_22_03_lts_sp3
   srcname: fonttools
   binnames:
@@ -2098,8 +2018,8 @@
   binnames:
     - python-fonttools
   visiblename: python-fonttools
-  version: 4.68.0
-  origversion: 4.68.0-1mamba
+  version: 4.69.1
+  origversion: 4.69.1-1mamba
   status: newest
   summary: A tool to convert OpenType and TrueType fonts to and from XML
   maintainers:
@@ -2151,12 +2071,12 @@
     - python-fonttools-debuginfo
     - python-fonttools-debugsource
   visiblename: python-fonttools
-  version: 4.66.1
-  origversion: 4.66.1-1
-  status: outdated
+  version: 4.69.1
+  origversion: 4.69.1-1
+  status: newest
   summary: Tools to manipulate font files
   maintainers:
-    - bero@lindev.ch
+    - angrypenguinpoland@gmail.com
   licenses:
     - MIT
   categories:
@@ -2167,18 +2087,6 @@
   visiblename: python-FontTools
   version: 3.39.0
   origversion: 3.39.0-bp155.2.11
-  status: outdated
-  summary: Suite of Tools and Libraries for Manipulating Fonts
-  licenses:
-    - MIT AND OFL-1.1
-  categories:
-    - Development/Languages/Python
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: python-FontTools
-  visiblename: python-FontTools
-  version: 4.47.2
-  origversion: 4.47.2-150600.1.2
   status: outdated
   summary: Suite of Tools and Libraries for Manipulating Fonts
   licenses:
@@ -2197,6 +2105,18 @@
     - MIT AND OFL-1.1
   categories:
     - Development/Languages/Python
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: python-FontTools
+  visiblename: python-FontTools
+  version: 4.47.2
+  origversion: 4.47.2-150600.1.2
+  status: outdated
+  summary: Suite of Tools and Libraries for Manipulating Fonts
+  licenses:
+    - MIT AND OFL-1.1
+  categories:
+    - Development/Languages/Python
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: python-FontTools
@@ -2204,14 +2124,74 @@
     - python314-FontTools
     - python313-FontTools
   visiblename: python-FontTools
-  version: 4.67.0
-  origversion: 4.67.0-1.1
+  version: 4.68.0
+  origversion: 4.68.0-1.1
   status: outdated
   summary: Suite of Tools and Libraries for Manipulating Fonts
   licenses:
     - MIT AND OFL-1.1
   categories:
     - Unspecified
+- repo: pardus_21
+  subrepo: main
+  srcname: fonttools
+  binnames:
+    - python3-fonttools
+    - python-fonttools-doc
+    - fonttools
+  visiblename: fonttools
+  version: 4.19.1
+  origversion: 4.19.1-1
+  status: outdated
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - lfaraone@debian.org
+    - mwei@debian.org
+  categories:
+    - fonts
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: fonttools
+  binnames:
+    - python3-fonttools
+    - fonttools
+    - python-fonttools-doc
+  visiblename: fonttools
+  version: 4.57.0
+  origversion: 4.57.0-1+deb13u1
+  status: outdated
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - lfaraone@debian.org
+    - mwei@debian.org
+  categories:
+    - fonts
+- repo: parrot
+  subrepo: parrot/main
+  srcname: fonttools
+  binnames:
+    - python3-fonttools
+    - fonttools
+    - python-fonttools-doc
+  visiblename: fonttools
+  version: 4.57.0
+  origversion: 4.57.0-1+deb13u1
+  status: outdated
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - lfaraone@debian.org
+    - mwei@debian.org
+  categories:
+    - fonts
+- repo: pclinuxos
+  srcname: fonttools
+  visiblename: fonttools
+  version: 4.60.1
+  origversion: 4.60.1-1pclos2025
+  status: outdated
+  summary: A tool to convert True/OpenType fonts to XML and back
+  categories:
+    - Development/Other
 - repo: pisi_main
   subrepo: main
   srcname: programming/language/python3/python3-fonttools
@@ -2254,7 +2234,7 @@
   srcname: fonts/py-fonttools
   binname: py314-fonttools
   visiblename: fonts/py-fonttools
-  version: 4.68.0
+  version: 4.69.1
   origversion: null
   status: newest
   summary: Library for manipulating fonts
@@ -2263,10 +2243,10 @@
   categories:
     - fonts
 - repo: pld
-  srcname: python3-fonttools
-  visiblename: python3-fonttools
-  version: 4.56.0
-  origversion: 4.56.0-1
+  srcname: fonttools
+  visiblename: fonttools
+  version: 4.68.0
+  origversion: 4.68.0-2
   status: outdated
 - repo: pld
   srcname: python-fonttools
@@ -2274,30 +2254,6 @@
   version: 3.44.0
   origversion: 3.44.0-9
   status: legacy
-- repo: pld
-  srcname: fonttools
-  visiblename: fonttools
-  version: 4.60.1
-  origversion: 4.60.1-1
-  status: outdated
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: fonttools
-  binnames:
-    - fonttools
-    - python-fonttools
-    - python-fonttools-doc
-    - python3-fonttools
-  visiblename: fonttools
-  version: 3.35.1
-  origversion: 3.35.1-1
-  status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - lfaraone@debian.org
-    - mwei@debian.org
-  categories:
-    - devel
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: fonttools
@@ -2336,46 +2292,12 @@
   srcname: fonttools
   binname: fonttools
   visiblename: fonttools
-  version: 4.68.0
+  version: 4.69.1
   origversion: null
   status: newest
   summary: Tools to manipulate font files
   maintainers:
     - just@letterror.com
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: fonttools
-  binnames:
-    - python3-fonttools
-    - python-fonttools-doc
-    - fonttools
-  visiblename: fonttools
-  version: 4.38.0
-  origversion: 4.38.0-1+deb12u1
-  status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - lfaraone@debian.org
-    - mwei@debian.org
-  categories:
-    - fonts
-- repo: raspbian_stable
-  subrepo: main
-  srcname: fonttools
-  binnames:
-    - python3-fonttools
-    - fonttools
-    - python-fonttools-doc
-  visiblename: fonttools
-  version: 4.57.0
-  origversion: 4.57.0-1+deb13u1
-  status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - lfaraone@debian.org
-    - mwei@debian.org
-  categories:
-    - fonts
 - repo: raspbian_testing
   subrepo: main
   srcname: fonttools
@@ -2384,9 +2306,9 @@
     - fonttools
     - python-fonttools-doc
   visiblename: fonttools
-  version: 4.65.0
-  origversion: 4.65.0-1
-  status: outdated
+  version: 4.69.1+really4.65.0
+  origversion: 4.69.1+really4.65.0-1
+  status: incorrect
   maintainers:
     - debian-fonts@lists.debian.org
     - lfaraone@debian.org
@@ -2397,7 +2319,7 @@
   srcname: python-fonttools
   binname: python-fonttools
   visiblename: python-fonttools
-  version: 4.68.0
+  version: 4.69.1
   origversion: null
   status: newest
   summary: Tools to manipulate font files (3.14)
@@ -2405,15 +2327,6 @@
     - python@ravenports.com
   categories:
     - python
-- repo: wikidata
-  srcname: Q107384152
-  visiblename: fonttools
-  version: 4.68.0
-  origversion: null
-  status: newest
-  summary: Python library
-  licenses:
-    - MIT License
 - repo: rosa_2019_1
   subrepo: main/release
   srcname: fonttools
@@ -2507,9 +2420,9 @@
 - repo: spack
   srcname: py-fonttools
   visiblename: py-fonttools
-  version: 4.39.4
+  version: 4.69.1
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - fallback-mnt-spack@repology
   licenses:
@@ -2519,7 +2432,7 @@
   visiblename: fonttools
   version: 4.68.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A library for manipulating fonts, written in Python
   maintainers:
     - rene@exactco.de
@@ -2623,23 +2536,6 @@
   categories:
     - universe/text
 - repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: fonttools
-  binnames:
-    - python3-fonttools
-    - fonttools
-    - python-fonttools-doc
-  visiblename: fonttools
-  version: 4.55.3
-  origversion: 4.55.3-2build1
-  status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - lfaraone@debian.org
-    - mwei@debian.org
-  categories:
-    - universe/text
-- repo: ubuntu_25_04
   subrepo: plucky-updates/universe
   srcname: fonttools
   binnames:
@@ -2652,6 +2548,23 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - lfaraone@debian.org
+    - mwei@debian.org
+  categories:
+    - universe/text
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: fonttools
+  binnames:
+    - python3-fonttools
+    - fonttools
+    - python-fonttools-doc
+  visiblename: fonttools
+  version: 4.55.3
+  origversion: 4.55.3-2build1
+  status: outdated
+  maintainers:
+    - debian-fonts@lists.debian.org
     - lfaraone@debian.org
     - mwei@debian.org
   categories:
@@ -2749,9 +2662,9 @@
     - fonttools
     - python-fonttools-doc
   visiblename: fonttools
-  version: 4.65.0
-  origversion: 4.65.0-1
-  status: outdated
+  version: 4.69.1+really4.65.0
+  origversion: 4.69.1+really4.65.0-1
+  status: incorrect
   maintainers:
     - debian-fonts@lists.debian.org
     - lfaraone@debian.org
@@ -2788,3 +2701,12 @@
     - MIT
     - OFL-1.1
     - BSD-3-Clause
+- repo: wikidata
+  srcname: Q107384152
+  visiblename: fonttools
+  version: 4.69.1
+  origversion: null
+  status: newest
+  summary: Python library
+  licenses:
+    - MIT License
