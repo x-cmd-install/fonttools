@@ -46,22 +46,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,350 · **Forks**: 601 · **Open issues**: 1,860 · **Contributors**: 176
+- **Stars**: 5,350 · **Forks**: 602 · **Open issues**: 1,860 · **Contributors**: 176
 
 ## Totals (cumulative)
 
-- **Releases**: 239 · **Merged PRs**: 1886 · **Open PRs**: 112 · **Closed issues**: 1548 · **Open issues**: 312 · **Commits**: 13754
+- **Releases**: 239 · **Merged PRs**: 1886 · **Open PRs**: 113 · **Closed issues**: 1548 · **Open issues**: 312 · **Commits**: 13754
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 59 | 25 | 5 | 8 | 92 |
-| last60d | 2026-10-06 | 4 | 129 | 51 | 20 | 13 | 204 |
-| 90d | 2026-09-06 | 7 | 197 | 54 | 24 | 14 | 415 |
-| last180d | 2026-06-08 | 8 | 248 | 57 | 34 | 19 | 611 |
-| 360d | 2025-12-10 | 12 | 308 | 59 | 54 | 23 | 965 |
-| last720d | 2024-12-15 | 32 | 437 | 64 | 135 | 47 | 1505 |
+| 30d | 2026-11-06 | 2 | 59 | 26 | 5 | 8 | 82 |
+| last60d | 2026-10-07 | 4 | 119 | 52 | 20 | 13 | 158 |
+| 90d | 2026-09-07 | 7 | 196 | 55 | 24 | 14 | 397 |
+| last180d | 2026-06-09 | 8 | 248 | 58 | 34 | 19 | 605 |
+| 360d | 2025-12-11 | 12 | 308 | 60 | 53 | 23 | 900 |
+| last720d | 2024-12-16 | 32 | 437 | 65 | 135 | 47 | 1505 |
+
+## Distribution status
+
+Reported by **187** distros on [repology.org](https://repology.org/project/fonttools). **27** are ✅ on the latest upstream release, **139** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.69.1+really4.65.0` | incorrect |
+| Debian 14 | `4.69.1+really4.65.0` | incorrect |
+| Debian 13 | `4.57.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.61.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.46.0` | ⚠️ outdated |
+| Arch | `4.69.1` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `4.69.1` | ✅ latest |
+| Nix unstable | `4.63.0` | ⚠️ outdated |
+| Void | `4.59.0` | ⚠️ outdated |
+| Alpine edge | `4.60.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.68.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -72,4 +91,4 @@ Install metadata for fonttools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:22:41Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:11:17Z._
