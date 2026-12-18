@@ -14,11 +14,11 @@ x install fonttools
 
 ## Code insight
 
-Total: **211,976** lines of code across **1008** files in the top 5 languages.
+Total: **212,076** lines of code across **1008** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 200,749 | 10,874 | 25,655 | 607 |
+| Python | 200,849 | 10,876 | 25,675 | 607 |
 | ReStructuredText | 8,077 | 0 | 2,348 | 230 |
 | OpenType | 2,787 | 357 | 427 | 168 |
 | Xml | 103 | 0 | 0 | 1 |
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.69.1` (2026-11-25)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 5,365 · **Forks**: 619 · **Open issues**: 1,862 · **Contributors**: 180
+- **Stars**: 5,367 · **Forks**: 624 · **Open issues**: 1,863 · **Contributors**: 181
 
 ## Totals (cumulative)
 
-- **Releases**: 239 · **Merged PRs**: 1899 · **Open PRs**: 142 · **Closed issues**: 1552 · **Open issues**: 310 · **Commits**: 13768
+- **Releases**: 239 · **Merged PRs**: 1901 · **Open PRs**: 148 · **Closed issues**: 1553 · **Open issues**: 310 · **Commits**: 13770
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 35 | 49 | 1 | 9 | 55 |
-| last60d | 2026-10-17 | 3 | 102 | 74 | 13 | 12 | 150 |
-| 90d | 2026-09-17 | 6 | 193 | 82 | 24 | 14 | 379 |
-| last180d | 2026-06-19 | 8 | 252 | 87 | 35 | 20 | 585 |
-| 360d | 2025-12-21 | 11 | 309 | 89 | 50 | 24 | 913 |
-| last720d | 2024-12-26 | 32 | 449 | 94 | 136 | 47 | 1518 |
+| 30d | 2026-11-18 | 2 | 33 | 54 | 2 | 7 | 57 |
+| last60d | 2026-10-19 | 3 | 102 | 79 | 14 | 12 | 152 |
+| 90d | 2026-09-19 | 6 | 191 | 88 | 25 | 14 | 381 |
+| last180d | 2026-06-21 | 8 | 253 | 93 | 36 | 20 | 587 |
+| 360d | 2025-12-23 | 11 | 311 | 95 | 51 | 24 | 915 |
+| last720d | 2024-12-28 | 32 | 451 | 100 | 137 | 47 | 1520 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for fonttools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:23:21Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:58:20Z._
