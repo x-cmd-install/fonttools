@@ -14,11 +14,11 @@ x install fonttools
 
 ## Code insight
 
-Total: **212,076** lines of code across **1008** files in the top 5 languages.
+Total: **212,092** lines of code across **1008** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 200,849 | 10,876 | 25,675 | 607 |
+| Python | 200,865 | 10,877 | 25,679 | 607 |
 | ReStructuredText | 8,077 | 0 | 2,348 | 230 |
 | OpenType | 2,787 | 357 | 427 | 168 |
 | Xml | 103 | 0 | 0 | 1 |
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,367 · **Forks**: 624 · **Open issues**: 1,863 · **Contributors**: 181
+- **Stars**: 5,368 · **Forks**: 627 · **Open issues**: 1,864 · **Contributors**: 182
 
 ## Totals (cumulative)
 
-- **Releases**: 239 · **Merged PRs**: 1901 · **Open PRs**: 148 · **Closed issues**: 1553 · **Open issues**: 310 · **Commits**: 13770
+- **Releases**: 239 · **Merged PRs**: 1902 · **Open PRs**: 149 · **Closed issues**: 1554 · **Open issues**: 310 · **Commits**: 13771
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 33 | 54 | 2 | 7 | 57 |
-| last60d | 2026-10-19 | 3 | 102 | 79 | 14 | 12 | 152 |
-| 90d | 2026-09-19 | 6 | 191 | 88 | 25 | 14 | 381 |
-| last180d | 2026-06-21 | 8 | 253 | 93 | 36 | 20 | 587 |
-| 360d | 2025-12-23 | 11 | 311 | 95 | 51 | 24 | 915 |
-| last720d | 2024-12-28 | 32 | 451 | 100 | 137 | 47 | 1520 |
+| 30d | 2026-11-19 | 2 | 34 | 55 | 2 | 8 | 58 |
+| last60d | 2026-10-20 | 3 | 101 | 75 | 13 | 13 | 153 |
+| 90d | 2026-09-20 | 6 | 192 | 89 | 25 | 15 | 382 |
+| last180d | 2026-06-22 | 8 | 251 | 94 | 35 | 21 | 588 |
+| 360d | 2025-12-24 | 11 | 312 | 96 | 51 | 25 | 916 |
+| last720d | 2024-12-29 | 32 | 452 | 101 | 137 | 48 | 1521 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for fonttools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:58:20Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:10:55Z._
