@@ -14,11 +14,11 @@ x install fonttools
 
 ## Code insight
 
-Total: **212,636** lines of code across **1012** files in the top 5 languages.
+Total: **213,446** lines of code across **1013** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 201,409 | 10,955 | 25,763 | 611 |
+| Python | 202,219 | 11,000 | 25,859 | 612 |
 | ReStructuredText | 8,077 | 0 | 2,348 | 230 |
 | OpenType | 2,787 | 357 | 427 | 168 |
 | Xml | 103 | 0 | 0 | 1 |
@@ -42,45 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.69.1` (2026-11-25)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 
 ## Popularity
 
-- **Stars**: 5,380 · **Forks**: 638 · **Open issues**: 1,868 · **Contributors**: 191
+- **Stars**: 5,381 · **Forks**: 640 · **Open issues**: 1,868 · **Contributors**: 193
 
 ## Totals (cumulative)
 
-- **Releases**: 239 · **Merged PRs**: 1918 · **Open PRs**: 158 · **Closed issues**: 1559 · **Open issues**: 309 · **Commits**: 13787
+- **Releases**: 239 · **Merged PRs**: 1931 · **Open PRs**: 156 · **Closed issues**: 1566 · **Open issues**: 302 · **Commits**: 13803
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 42 | 60 | 3 | 9 | 50 |
-| last60d | 2026-10-26 | 3 | 100 | 76 | 13 | 15 | 152 |
-| 90d | 2026-09-26 | 5 | 202 | 98 | 26 | 17 | 384 |
-| last180d | 2026-06-28 | 8 | 266 | 103 | 37 | 23 | 602 |
-| 360d | 2025-12-30 | 11 | 328 | 105 | 52 | 26 | 933 |
-| last720d | 2025-01-04 | 32 | 467 | 110 | 139 | 50 | 1533 |
-
-## Distribution status
-
-Reported by **186** distros on [repology.org](https://repology.org/project/fonttools). **37** are ✅ on the latest upstream release, **128** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.69.1+really4.65.0` | incorrect |
-| Debian 14 | `4.69.1+really4.65.0` | incorrect |
-| Debian 13 | `4.57.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.61.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.46.0` | ⚠️ outdated |
-| Arch | `4.69.1` | ✅ latest |
-| Homebrew | `4.69.1` | ✅ latest |
-| Fedora rawhide | `4.69.1` | ✅ latest |
-| Nix unstable | `4.63.0` | ⚠️ outdated |
-| Void | `4.59.0` | ⚠️ outdated |
-| Alpine edge | `4.60.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.68.0` | ⚠️ outdated |
+| 30d | 2026-11-26 | 0 | 54 | 60 | 8 | 4 | 68 |
+| last60d | 2026-10-27 | 3 | 113 | 74 | 20 | 8 | 171 |
+| 90d | 2026-09-27 | 5 | 215 | 96 | 33 | 10 | 403 |
+| last180d | 2026-06-29 | 8 | 279 | 101 | 43 | 16 | 621 |
+| 360d | 2025-12-31 | 11 | 341 | 103 | 59 | 19 | 952 |
+| last720d | 2025-01-05 | 32 | 480 | 108 | 146 | 43 | 1549 |
 
 ## Improve this data
 
@@ -91,4 +72,4 @@ Install metadata for fonttools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:09:53Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:46:23Z._
