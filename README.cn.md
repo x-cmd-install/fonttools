@@ -26,13 +26,13 @@ x install fonttools
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.8 / 10**
+总评分: **6 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 13/30 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -46,22 +46,22 @@ x install fonttools
 
 ## 流行度
 
-- **Star**: 5,389 · **Fork**: 646 · **开放 issue**: 1,869 · **贡献者**: 195
+- **Star**: 5,394 · **Fork**: 648 · **开放 issue**: 1,870 · **贡献者**: 195
 
 ## 累计统计
 
-- **发布数**: 239 · **已合并 PR**: 1944 · **开放 PR**: 151 · **已关闭 issue**: 1567 · **开放 issue**: 302 · **提交数**: 13818
+- **发布数**: 239 · **已合并 PR**: 1944 · **开放 PR**: 152 · **已关闭 issue**: 1567 · **开放 issue**: 303 · **提交数**: 13818
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 61 | 53 | 9 | 2 | 76 |
-| last60d | 2026-10-30 | 2 | 124 | 67 | 21 | 6 | 173 |
-| 90d | 2026-09-30 | 4 | 223 | 90 | 34 | 10 | 315 |
-| last180d | 2026-07-02 | 8 | 287 | 96 | 43 | 15 | 599 |
-| 360d | 2026-01-03 | 11 | 354 | 98 | 59 | 19 | 968 |
-| last720d | 2025-01-08 | 32 | 491 | 103 | 146 | 43 | 1562 |
+| 30d | 2026-11-30 | 0 | 60 | 53 | 9 | 3 | 76 |
+| last60d | 2026-10-31 | 2 | 124 | 68 | 21 | 7 | 173 |
+| 90d | 2026-10-01 | 4 | 220 | 91 | 34 | 11 | 315 |
+| last180d | 2026-07-03 | 8 | 286 | 97 | 43 | 16 | 599 |
+| 360d | 2026-01-04 | 11 | 354 | 99 | 58 | 20 | 968 |
+| last720d | 2025-01-09 | 32 | 491 | 104 | 146 | 44 | 1562 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ fonttools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:01:37Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:30:33Z._
