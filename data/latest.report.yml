@@ -2,15 +2,15 @@ about:
   description: "A library to manipulate font files from Python."
   license: MIT
   homepage: 
-  head: 9d16e6f
+  head: fc572ae
   archived: false
   latestVersion: "4.69.1"
   latestRelease: "4.69.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:57:04Z
+  collectedAt: 2027-01-02T07:15:37Z
 timeline:
   created: 2013-07-24
-  lastCommit: 2026-12-28
+  lastCommit: 2027-01-02
   lastVersion: 2026-11-25
   lastRelease: 2026-11-25
   lastPrerelease: 
@@ -19,77 +19,77 @@ popularity:
   watcher: 116
   fork: 654
   release: 239
-  contributor: 195
+  contributor: 197
   pullRequest: 2606
   issue: 1871
 language:
-  Python: 8483124
+  Python: 8484442
   Jupyter Notebook: 3522
-totalBytes: 8486646
+totalBytes: 8487964
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 59
-    openPR: 57
+    openPR: 54
     closedIssue: 8
     openIssue: 3
-    commit: 76
+    commit: 78
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
-    mergedPR: 119
-    openPR: 74
-    closedIssue: 19
+    mergedPR: 120
+    openPR: 72
+    closedIssue: 18
     openIssue: 8
-    commit: 173
+    commit: 175
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 4
-    mergedPR: 195
-    openPR: 99
+    mergedPR: 197
+    openPR: 97
     closedIssue: 34
     openIssue: 12
-    commit: 315
+    commit: 317
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 8
-    mergedPR: 286
-    openPR: 105
+    mergedPR: 287
+    openPR: 103
     closedIssue: 43
     openIssue: 17
-    commit: 599
+    commit: 601
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 11
-    mergedPR: 353
-    openPR: 107
+    mergedPR: 354
+    openPR: 105
     closedIssue: 57
     openIssue: 21
-    commit: 968
+    commit: 970
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 32
-    mergedPR: 491
-    openPR: 112
+    mergedPR: 493
+    openPR: 110
     closedIssue: 146
     openIssue: 45
-    commit: 1562
+    commit: 1564
 total:
   release: 239
-  mergedPR: 1944
-  openPR: 160
+  mergedPR: 1946
+  openPR: 158
   closedIssue: 1567
   openIssue: 304
-  commit: 13818
+  commit: 13820
 ---
 path: /home/runner/.x-repo/github.com/fonttools/fonttools
-collectedAt: 2027-01-01T07:57:10Z
+collectedAt: 2027-01-02T07:15:44Z
 loc:
   Python:
-    code: 202964
+    code: 202993
     comments: 11041
-    blanks: 25958
+    blanks: 25963
     files: 614
   ReStructuredText:
     code: 8100
@@ -157,9 +157,9 @@ loc:
     blanks: 96
     files: 38
 total:
-  code: 214330
+  code: 214359
   comments: 12696
-  blanks: 29201
+  blanks: 29206
   files: 1067
 ---
 date: "2026-12-28"
